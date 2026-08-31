@@ -66,5 +66,13 @@ static const char unknown_str[] = "n/a";
  */
 static const struct arg args[] = {
 	/* function format          argument */
-	{ datetime, "%s",           "%F %T" },
+	{ run_command, "^c#E49263^ %s ^d^",			  "sb-updates" },
+	{ run_command, "^c#454545^ %s ^d^",           "echo '|'" },
+	{ run_command, "^c#C678DD^ %s ^d^",			  "sb-battery" },
+	{ run_command, "^c#454545^ %s ^d^",           "echo '|'" },
+	{ run_command, "^c#E5C07B^ %s ^d^",           "sb-brightness" },
+	{ run_command, "^c#454545^ %s ^d^",           "echo '|'" },
+	{ run_command, "^c#98C379^ %s ^d^",           "sb-volume" },
+	{ run_command, "^c#454545^ %s ^d^",           "echo '|'" },
+	{ datetime, "^c#61afef^%s ^d^",           "%l:%M%P" },
 };

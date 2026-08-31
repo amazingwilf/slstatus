@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+current=`pulsemixer --get-volume | cut -d' ' -f1`
+status=`pulsemixer --get-mute`
+
+if [[ "$current" -gt 40 ]]; then
+    icon=""
+elif [[ "$volume" -gt 15 ]]; then
+    icon=""
+else
+    icon=""
+fi
+
+
+if [[ "$status" -eq "1" ]]; then
+    echo "󰖁 Muted"
+else
+    echo "$icon $current%"
+fi
